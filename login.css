@@ -1,4 +1,5 @@
 label {
   width: 60px;
-  display: block !important;
+  display: block !important; 
 }
+/* The "!important" variable will overide inline style tags and header tags  */
